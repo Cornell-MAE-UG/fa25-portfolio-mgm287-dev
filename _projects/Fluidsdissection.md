@@ -3,7 +3,7 @@ layout: project
 title: Fluid Mechanical Dissection
 description: MAE 3230
 technologies: [None]
-image:
+image:/assets/images/Lawnmower.png
 ---
 
 
@@ -17,3 +17,4 @@ For the fluid mechanical dissection, we received a lawnmower. Dissection of the 
 We decided to investigate the carburetor as the main fluid mechanical device. With the assumptions that there is an inviscid, incompressible, steady-state flow, we are able to use the Bernoulli equation to explain how fuel gets sucked into the Venturi. There were also several valves to investigate, which controlled the flow in various ways.
 
 [Link to Full Investigation](https://drive.google.com/drive/u/0/folders/19R7FFL7mj1eN6y-DEWHazdv_bvrsOvEP)
+![Carburetor]({{"/assets/images/Carburetor.jpeg" | relative_url}}){: .inline-image-r style="width: 200px"}
