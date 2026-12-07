@@ -3,7 +3,7 @@ layout: project
 title: Fluid Mechanical Dissection
 description: MAE 3230
 technologies: [None]
-image:/assets/images/Lawnmower.png
+image: /assets/images/Lawnmower.png
 ---
 
 
