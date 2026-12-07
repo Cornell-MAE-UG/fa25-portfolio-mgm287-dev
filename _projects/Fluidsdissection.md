@@ -7,7 +7,7 @@ image: /assets/images/Lawnmower.png
 ---
 
 
-# Fluid Mechanical Dissection
+# Lawnmower
 
 ## Overview
 For the fluid mechanical dissection, we received a lawnmower. Dissection of the lawnmower took many days given its size and difficulty in taking apart the engine. We first tried to separate the attachment to the lawn mower blade from the shaft, but after several attempts, we realized we had to try a different method. Later, we managed to get the casing separated, but because our valves fell into the cylindrical shaft, we had to hammer away the connection rod to fully separate the engine. At the end, we were able to fully dissect the engine and examine the carburetor in detail. 
